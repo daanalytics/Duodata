@@ -1,8 +1,4 @@
 statuses:
-  - name: Draft
-    color: "#B1B3B3"
-    sort_order: 1
-    description: Initial stage for new items
   - name: Proposed
     color: "#8896a6"
     sort_order: 1

@@ -1,16 +1,8 @@
 periods:
   - Daily
-  - name: Half-yearly
-    description: Twice per year
   - Per Draw
   - Weekly
   - Monthly
   - Quarterly
   - Annual
   - Calendar Year (Licence)
-  - name: Daily (business days)
-    description: Once per business day
-  - name: Hourly
-    description: Once per hour
-  - name: Ongoing
-    description: Continuous updates
