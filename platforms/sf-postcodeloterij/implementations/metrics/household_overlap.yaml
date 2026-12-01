@@ -6,5 +6,5 @@ metricImplementations:
     description: null
     deepLink: null
     schemaObjectRef: null
-    technicalRule: COUNT_IF(hh_brands = 2) FROM (SELECT HOUSEHOLD_ID, COUNT(DISTINCT LOTTERY_CODE) hh_brands
-      FROM DIM_PARTICIPANT GROUP BY 1)
+    technicalRule: COUNT_IF(hh_brands = 2) FROM (SELECT HOUSEHOLD_ID, COUNT(DISTINCT
+      LOTTERY_CODE) hh_brands FROM DIM_PARTICIPANT GROUP BY 1)

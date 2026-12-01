@@ -18,9 +18,13 @@ tags:
       licensed lottery brands.
   - name: engagement
   - name: finance
+  - name: Group / Novamedia Annual Report 2024
+    description: Release (due 2025-06-30)
   - name: growth
   - name: impact
   - name: kpi
+  - name: KSA Licence Report FY2024
+    description: Release (due 2025-03-31)
   - name: KSA-Licence
     description: "Kansspelautoriteit article-3 charity-lottery licence reporting
       obligations: afdracht %, ANBI share, prize disclosure and gaming-tax
@@ -30,6 +34,8 @@ tags:
     description: Fundatie ownership structure anchoring the near-zero net result by
       design; no profit distribution.
   - name: northstar
+  - name: Ontology v1 Participant & Growth Model
+    description: Release (due 2025-07-15)
   - name: operations
   - name: Participant-Growth
     description: "Subscriber base dynamics: tickets in play, active participants,
@@ -49,9 +55,13 @@ tags:
     description: Dutch statutory accounts under Boek 2 BW / Dutch GAAP with RJ 640
       guidance for non-profit and fundraising organisations.
   - name: statutory
+  - name: Statutory Annual Accounts FY2024 (per N.V.)
+    description: Release (due 2025-05-31)
   - name: tax
   - name: Toekenningenraad
     description: Independent proceeds-allocation council framework governing how
       afdracht is assigned to beneficiaries.
+  - name: Toekenningenraad Beneficiary Allocation 2025
+    description: Release (due 2025-09-30)
   - name: topline
   - name: VriendenLoterij

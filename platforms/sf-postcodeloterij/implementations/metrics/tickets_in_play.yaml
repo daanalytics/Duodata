@@ -3,7 +3,8 @@ metricImplementations:
     platform: sf-postcodeloterij
     name: TICKETS_IN_PLAY
     physicalId: TICKETS_IN_PLAY
-    description: Fact name must be TICKETS_IN_PLAY so plus_premium_mix can SUM it. COUNT of billed ticket-draw rows.
+    description: Fact name must be TICKETS_IN_PLAY so plus_premium_mix can SUM it.
+      COUNT of billed ticket-draw rows.
     deepLink: null
     schemaObjectRef:
       database: POSTCODELOTERIJ

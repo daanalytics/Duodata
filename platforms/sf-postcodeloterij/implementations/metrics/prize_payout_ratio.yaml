@@ -3,7 +3,8 @@ metricImplementations:
     platform: sf-postcodeloterij
     name: PRIZE_PAYOUT_RATIO
     physicalId: PRIZE_PAYOUT_RATIO
-    description: On FCT_FINANCE_MONTH / FINANCE_MONTH. Requires facts GROSS_PRIZE_VALUE_EUR and INLEG_EUR on that table.
+    description: On FCT_FINANCE_MONTH / FINANCE_MONTH. Requires facts
+      GROSS_PRIZE_VALUE_EUR and INLEG_EUR on that table.
     deepLink: null
     schemaObjectRef:
       database: POSTCODELOTERIJ

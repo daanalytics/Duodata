@@ -6,4 +6,5 @@ metricImplementations:
     description: null
     deepLink: null
     schemaObjectRef: null
-    technicalRule: SUM(WERVINGSKOSTEN_EUR + ORGANISATIEKOSTEN_EUR + PERSONEELSKOSTEN_EUR + AFSCHRIJVINGEN_EUR)
+    technicalRule: SUM(WERVINGSKOSTEN_EUR + ORGANISATIEKOSTEN_EUR +
+      PERSONEELSKOSTEN_EUR + AFSCHRIJVINGEN_EUR)

@@ -3,7 +3,8 @@ metricImplementations:
     platform: sf-postcodeloterij
     name: FCT_FINANCE_MONTH.INLEG_EUR
     physicalId: POSTCODELOTERIJ.SAMPLE_SCHEMA.FCT_FINANCE_MONTH.INLEG_EUR
-    description: Sample has no separate statutory income account; same column as gross inleg.
+    description: Sample has no separate statutory income account; same column as
+      gross inleg.
     deepLink: null
     schemaObjectRef: null
     technicalRule: SUM(INLEG_EUR)

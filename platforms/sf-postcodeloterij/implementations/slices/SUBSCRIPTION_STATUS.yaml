@@ -3,8 +3,9 @@ sliceImplementations:
     platform: sf-postcodeloterij
     name: FCT_SUBSCRIPTION_EVENT.EVENT_TYPE
     physicalId: POSTCODELOTERIJ.SAMPLE_SCHEMA.FCT_SUBSCRIPTION_EVENT.EVENT_TYPE
-    description: 'Event history, not a current-status column. Value map: acquired → Active, cancelled
-      → Cancelled, upgraded → Upgraded, payment_failed → Paused.'
+    description: "Event history, not a current-status column. Value map: acquired →
+      Active, cancelled → Cancelled, upgraded → Upgraded, payment_failed →
+      Paused."
     deepLink: null
     schemaObjectRef: null
     values:

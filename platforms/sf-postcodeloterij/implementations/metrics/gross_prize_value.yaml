@@ -15,7 +15,8 @@ metricImplementations:
     platform: sf-postcodeloterij
     name: GROSS_PRIZE_VALUE_EUR
     physicalId: GROSS_PRIZE_VALUE_EUR
-    description: Monthly prize pot on FCT_FINANCE_MONTH so prize_payout_ratio can SUM(GROSS_PRIZE_VALUE_EUR). Do not add to FCT_PRIZE.
+    description: Monthly prize pot on FCT_FINANCE_MONTH so prize_payout_ratio can
+      SUM(GROSS_PRIZE_VALUE_EUR). Do not add to FCT_PRIZE.
     deepLink: null
     schemaObjectRef:
       database: POSTCODELOTERIJ
